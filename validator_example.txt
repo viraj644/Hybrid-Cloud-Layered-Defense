@@ -1,2 +1,0 @@
-Run: python src/firewall_rule_validator.py
-Expected result: Checked 8 firewall rule rows. No basic CSV review issues found.

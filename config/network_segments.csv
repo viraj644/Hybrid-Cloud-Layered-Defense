@@ -1,0 +1,10 @@
+﻿Segment,Example CIDR,Purpose
+On-prem DMZ,10.10.10.0/24,"Reverse proxy, public gateway, secure email gateway"
+User LAN,10.10.20.0/24,Employee workstations
+Internal servers,10.10.30.0/24,"Directory, file and internal application servers"
+On-prem management,10.10.40.0/24,MFA jump host and network management
+Cloud VPC,10.20.0.0/16,Cloud network boundary
+Cloud public subnet,10.20.10.0/24,Load balancer / WAF ingress only
+Cloud application subnet,10.20.20.0/24,Private application workloads
+Cloud data subnet,10.20.30.0/24,Database and storage endpoints
+Cloud management subnet,10.20.40.0/24,Restricted cloud administration

@@ -1,9 +1,0 @@
-﻿Boundary,Allowed example,Default restriction / control
-Internet → DMZ,TCP 443 to WAF/reverse proxy; TCP 25 only if inbound mail is operated,Deny other inbound; no direct internal or database access
-DMZ → internal,"Named proxy-to-app flow, e.g. TCP 8443","Deny DMZ access to user, directory, file and management networks by default"
-User LAN → servers,Approved business apps; DNS to approved resolvers,Deny direct database and server administration by default
-On-prem ↔ cloud,"Required app flows over IPsec/private link, e.g. TCP 443",No broad any-to-any routing; narrow routes
-Cloud public → app,WAF/load balancer to private app target on required port,No public IP on app instances
-Cloud app → data,"App security group to DB, e.g. TCP 5432 for PostgreSQL",No public DB ingress; deny other sources
-Management → infrastructure,MFA jump host to approved admin endpoints,No direct internet administration
-Workload egress,"Approved DNS, NTP, updates and allowlisted APIs",Deny unrestricted outbound; alert on unusual destinations

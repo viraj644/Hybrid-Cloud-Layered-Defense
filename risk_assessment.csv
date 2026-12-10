@@ -1,0 +1,9 @@
+﻿Threat,Likelihood,Impact,Mitigation control
+Phishing email with malicious attachment,High,High,"Email gateway, SPF/DKIM/DMARC checks, sandbox, EDR, user reporting"
+Internet-facing web service exploit,Medium,High,"Perimeter firewall, WAF, DMZ isolation, patching, NIDS/NIPS"
+Compromised workstation lateral movement,High,High,"User/server segmentation, internal firewall, EDR, least privilege, NIDS"
+Stolen VPN or cloud admin credentials,Medium,High,"MFA, privileged access, jump host, restricted management subnet, monitoring"
+Ransomware on cloud workload,Medium,High,"Cloud EDR, restricted security groups, sandboxing, immutable backups"
+Cloud database data exfiltration,Medium,High,"Private data subnet, no public ingress, egress filtering, least privilege, SIEM"
+Command-and-control traffic,Medium,High,"DNS/web filtering, egress allowlists, NIDS/NIPS, EDR behavioral alerts"
+Misconfigured cloud security group,Medium,High,"Default-deny, configuration review, cloud audit logs, continuous posture checks"
